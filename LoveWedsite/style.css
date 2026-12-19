@@ -1,0 +1,356 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 20px;
+    min-height: 100vh;
+
+    background-image:
+        linear-gradient(
+            rgba(255, 230, 240, 0.20),
+            rgba(255, 230, 240, 0.20)
+        ),
+        url("images/love.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+}
+
+.card {
+   background: rgba(255, 255, 255, 0.78);
+    backdrop-filter: blur(5px);
+}
+
+.heart {
+    font-size: 70px;
+    animation: beat 1s infinite;
+}
+
+h1 {
+    color: #e75480;
+    margin: 20px 0;
+}
+
+h2 {
+    color: #b64b82;
+    margin-bottom: 20px;
+}
+
+p {
+    color: #74536a;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+button {
+    background: linear-gradient(45deg, #ff69a6, #c77dff);
+    border: none;
+    padding: 15px 30px;
+    color: white;
+    font-size: 17px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 5px 20px #e8a0c5;
+}
+
+.hidden {
+    display: none;
+}
+
+#surprise {
+    margin-top: 35px;
+    padding: 20px;
+    background: #fff0f6;
+    border-radius: 20px;
+    animation: appear 1s ease;
+}
+
+#surprise h3 {
+    color: #e75480;
+}
+
+.floating-heart {
+    position: fixed;
+    bottom: -30px;
+    font-size: 25px;
+    animation: float 6s linear forwards;
+    pointer-events: none;
+}
+
+@keyframes beat {
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+@keyframes float {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.gallery {
+    margin-top: 30px;
+}
+
+.gallery img {
+    width: 100%;
+    max-width: 250px;
+    height: 200px;
+    object-fit: cover;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px pink;
+}
+.music-box {
+    background: linear-gradient(135deg, #ffe0ec, #eadcff);
+    padding: 25px;
+    margin: 30px auto;
+    border-radius: 25px;
+    max-width: 350px;
+    box-shadow: 0 8px 25px #e9a6c5;
+    text-align: center;
+}
+
+.music-icon {
+    font-size: 45px;
+    animation: beat 1s infinite;
+}
+
+.music-box h3 {
+    color: #d94f91;
+    margin: 15px;
+}
+
+.music-box p {
+    font-size: 14px;
+}
+
+#musicButton {
+    background: linear-gradient(45deg, #ff69a6, #c77dff);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 25px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.love-story {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.story-card {
+    background: rgba(255, 255, 255, 0.78);
+    backdrop-filter: blur(5px);
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 450px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(220, 100, 150, 0.2);
+    transition: 0.3s;
+}
+
+.story-card:hover {
+    transform: translateY(-8px);
+}
+
+.story-card span {
+    font-size: 40px;
+}
+
+.story-card h2 {
+    color: #e75480;
+    margin-top: 12px;
+}
+
+.story-card p {
+    color: #80556c;
+    margin-top: 10px;
+}
+.letter-section {
+    text-align: center;
+    margin: 40px auto;
+}
+
+.letter {
+    display: none;
+    background: rgba(255, 255, 255, 0.78);
+    backdrop-filter: blur(5px);
+    padding: 30px;
+    margin: 25px auto;
+    max-width: 450px;
+    border-radius: 25px;
+    border: 2px dashed #ff69a6;
+    box-shadow: 0 5px 25px pink;
+    animation: appear 1s ease;
+}
+
+.letter h2 {
+    color: #e75480;
+}
+
+.letter h3 {
+    color: #d94f91;
+    margin-top: 20px;
+}
+.final-surprise {
+    text-align: center;
+    margin: 50px auto;
+    padding: 35px 20px;
+    background: rgba(255, 255, 255, 0.78);
+    backdrop-filter: blur(5px);
+    border-radius: 30px;
+    max-width: 550px;
+    box-shadow: 0 8px 25px pink;
+}
+
+.final-heart {
+    font-size: 70px;
+    animation: beat 1s infinite;
+}
+
+.final-surprise h1 {
+    color: #e75480;
+}
+
+.final-surprise h2 {
+    color: #b64b82;
+    margin: 20px 0;
+}
+
+#finalMessage {
+    margin-top: 25px;
+    color: #e75480;
+}
+/* Overall Website Layout */
+
+body {
+    display: block;
+    min-height: 100vh;
+    padding: 40px 20px;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+    display: block;
+}
+
+.card {
+    width: 100%;
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 45px 30px;
+}
+
+/* Gallery */
+
+.gallery {
+    text-align: center;
+    max-width: 900px;
+    margin: 50px auto;
+}
+
+.gallery img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin: 12px;
+}
+
+/* Love Story */
+
+.love-story {
+    max-width: 800px;
+    margin: 50px auto;
+}
+
+/* Music Player */
+
+.music-box {
+    max-width: 350px;
+    margin: 40px auto;
+}
+
+/* Love Letter */
+
+.letter-section {
+    max-width: 800px;
+    margin: 50px auto;
+}
+
+/* Final Surprise */
+
+.final-surprise {
+    max-width: 650px;
+    margin: 50px auto;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .card {
+        padding: 25px 15px;
+    }
+
+    .gallery img {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+
+    button {
+        max-width: 100%;
+    }
+}
